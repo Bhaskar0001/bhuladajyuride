@@ -1,0 +1,13 @@
+{
+  "name": "bhuladajyu-ride",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test:shared": "npm --prefix packages/shared run test",
+    "lint:web": "npm --prefix apps/web run lint",
+    "typecheck:web": "npm --prefix apps/web run typecheck",
+    "test:web": "npm --prefix apps/web run test",
+    "typecheck:passenger": "npm --prefix apps/passenger run typecheck",
+    "typecheck:driver": "npm --prefix apps/driver run typecheck"
+  }
+}

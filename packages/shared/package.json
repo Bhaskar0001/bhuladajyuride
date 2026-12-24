@@ -1,0 +1,19 @@
+{
+  "name": "@bhuladajyu/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared design tokens, translations, error mappings, and types for BHULADAJYU RIDE",
+  "exports": {
+    "./theme": "./theme/index.ts",
+    "./theme/tokens.json": "./theme/tokens.json",
+    "./theme/theme.css": "./theme/theme.css",
+    "./i18n": "./i18n/index.ts",
+    "./i18n/en.json": "./i18n/en.json",
+    "./i18n/hi.json": "./i18n/hi.json",
+    "./types": "./types/index.ts"
+  },
+  "scripts": {
+    "test": "node scripts/check-i18n.mjs",
+    "typecheck": "echo @bhuladajyu/shared types checked by consuming apps"
+  }
+}

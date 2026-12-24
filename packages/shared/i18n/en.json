@@ -1,0 +1,107 @@
+{
+  "brand": {
+    "name": "BHULADAJYU RIDE",
+    "tagline": "Rooted in Kumaon",
+    "welcomeHeadline": "Find a real ride from your village.",
+    "enter": "Enter",
+    "getStarted": "Get started",
+    "needHelpBooking": "I need help booking"
+  },
+  "nav": {
+    "home": "Home",
+    "bookings": "My Bookings",
+    "help": "Help",
+    "profile": "Profile",
+    "duty": "Duty",
+    "trips": "Trips",
+    "earnings": "Earnings",
+    "account": "Account"
+  },
+  "actions": {
+    "continue": "Continue",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "decline": "Decline",
+    "retry": "Try again",
+    "refresh": "Refresh",
+    "callSupport": "Call support",
+    "call112": "Call 112",
+    "rideNow": "Ride Now",
+    "scheduleRide": "Schedule a Ride",
+    "sharedSeat": "Shared Seat",
+    "goOnline": "Go Online",
+    "goOffline": "Go Offline"
+  },
+  "status": {
+    "REQUESTED": "Request sent",
+    "MATCHING": "Looking for a driver",
+    "DRIVER_ACCEPTED": "Driver replied. Check the fare",
+    "BOOKED": "Booking confirmed",
+    "DRIVER_ARRIVING": "Driver is coming",
+    "DRIVER_ARRIVED": "Driver has arrived",
+    "TRIP_STARTED": "Trip started",
+    "COMPLETED": "Trip completed",
+    "EXPIRED": "No driver confirmed",
+    "CANCELLED": "Cancelled",
+    "DRIVER_NO_SHOW": "Driver did not come",
+    "PASSENGER_NO_SHOW": "Pickup missed",
+    "DISPUTED": "Under review"
+  },
+  "states": {
+    "loading": "Loading…",
+    "checkingConnection": "Checking connection…",
+    "emptyTitle": "No data yet",
+    "emptyBookings": "No bookings yet",
+    "emptyDriverJobs": "No ride requests yet",
+    "connectionFailedTitle": "Could not load details",
+    "connectionFailedBody": "Please check your connection and try again.",
+    "lastUpdated": "Last updated",
+    "noVehiclesTitle": "No confirmed vehicle right now",
+    "noVehiclesBody": "Schedule for later or call us."
+  },
+  "errors": {
+    "NETWORK_OFFLINE": "No network. Your request was not sent. Try again.",
+    "NETWORK_TIMEOUT": "Checking your booking…",
+    "NO_DRIVER_AVAILABLE": "No vehicle confirmed. Schedule for later or call us.",
+    "SEAT_ALREADY_TAKEN": "Those seats were just booked. Choose again.",
+    "INVALID_TRANSITION": "This booking changed just now. Please refresh.",
+    "DRIVER_NOT_ELIGIBLE": "All required documents must be approved and valid before going online.",
+    "OTP_INVALID": "That code did not match. Please ask the passenger again.",
+    "OTP_LOCKED": "Too many tries. Wait a few minutes or call support.",
+    "FEATURE_DISABLED": "This option is not available right now.",
+    "ACTIVE_BOOKING_EXISTS": "Finish or cancel your active booking first.",
+    "UNKNOWN_ERROR": "This did not work. Try again or call support."
+  },
+  "driver": {
+    "homeTitle": "Driver Duty",
+    "statusOffline": "Offline",
+    "statusOnline": "Online",
+    "verificationNotice": "Account verification is required before going online.",
+    "documentsTitle": "Documents"
+  },
+  "passenger": {
+    "homeSubtitle": "Book a verified local ride from your village.",
+    "whereTo": "Where to?",
+    "pickup": "Pickup",
+    "activeBooking": "Active booking",
+    "sharedSeatHiddenNote": "Only verified rides currently open are shown."
+  },
+  "web": {
+    "portalTitle": "BHULADAJYU RIDE — Operations",
+    "navOverview": "Overview",
+    "navDispatch": "Live Dispatch",
+    "navVerification": "Verification",
+    "navRoutes": "Routes & Villages",
+    "navFareBands": "Fare Bands",
+    "navIncidents": "Incidents & SOS",
+    "navAudit": "Audit Log",
+    "navSettings": "Settings",
+    "notLoadedTitle": "Could not load records",
+    "notLoadedBody": "Check your connection and retry. No placeholder records are shown.",
+    "adminSignInRequired": "Sign-in is required to view this area."
+  },
+  "maps": {
+    "attribution": "Map data © OpenStreetMap contributors"
+  }
+}

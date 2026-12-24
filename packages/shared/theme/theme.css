@@ -1,0 +1,79 @@
+/* BHULADAJYU RIDE — Design Tokens (extracted from Stitch project 12405604960828198750) */
+
+:root {
+  /* Brand & Ink */
+  --color-primary: #0b2a43;
+  --color-on-primary: #ffffff;
+  --color-ink-navy: #021c2d;
+  --color-saffron: #fb7d06;
+  --color-on-saffron: #021c2d;
+  --color-burnt-orange: #db7710;
+  --color-orange-text: #b35a00;
+
+  /* Surfaces & Borders */
+  --color-background: #fff8ed;
+  --color-on-background: #021c2d;
+  --color-surface: #ffffff;
+  --color-on-surface: #021c2d;
+  --color-snow: #fdf6e2;
+  --color-on-snow: #021c2d;
+  --color-muted-text: #4d5b66;
+  --color-border: #e6d9c2;
+  --color-outline: #4d5b66;
+
+  /* Mountain & Route */
+  --color-mountain-blue: #6088b1;
+  --color-on-mountain-blue: #1d1d1d;
+  --color-route-blue: #3e6b96;
+  --color-on-route-blue: #ffffff;
+
+  /* Semantic Status */
+  --color-fir-green: #172317;
+  --color-success: #2e6b45;
+  --color-on-success: #ffffff;
+  --color-success-tint: #e4f0e8;
+  --color-on-success-tint: #172317;
+  --color-warning: #b35a00;
+  --color-warning-tint: #ffebd0;
+  --color-on-warning-tint: #021c2d;
+  --color-error: #c42342;
+  --color-on-error: #ffffff;
+  --color-error-tint: #fbe4e8;
+  --color-on-error-tint: #021c2d;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-ui: "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-mono: "PT Mono", monospace;
+
+  /* Spacing (8px base grid) */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-section: 24px;
+  --space-page-margin: 16px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-default: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Layout */
+  --layout-app-bar-height: 56px;
+  --layout-bottom-nav-height: 64px;
+  --layout-primary-button-height: 52px;
+  --layout-min-touch-target: 48px;
+  --layout-web-sidebar-width: 240px;
+
+  /* Elevation (flat, border-based) */
+  --border-hairline: 1px solid #e6d9c2;
+
+  /* Motion */
+  --motion-state-change: 100ms ease-out;
+  --motion-surface-enter: 220ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-surface-exit: 150ms cubic-bezier(0.3, 0, 1, 1);
+}

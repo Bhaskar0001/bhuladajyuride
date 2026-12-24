@@ -1,0 +1,61 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4
+    container_name: bhuladajyu-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-bhuladajyu}
+      POSTGRES_USER: ${POSTGRES_USER:-bhuladajyu}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_local_only}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./services/api/scripts/init-test-db.sql:/docker-entrypoint-initdb.d/01-init-test-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-bhuladajyu} -d ${POSTGRES_DB:-bhuladajyu}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: ./services/api
+      dockerfile: Dockerfile
+    container_name: bhuladajyu-api
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-bhuladajyu}:${POSTGRES_PASSWORD:-change_me_local_only}@postgres:5432/${POSTGRES_DB:-bhuladajyu}
+      FILE_VAULT_DIR: /var/bhuladajyu/vault
+    ports:
+      - "${API_PORT:-8000}:8000"
+    volumes:
+      - vaultdata:/var/bhuladajyu/vault
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["sh", "-c", "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+
+  worker:
+    build:
+      context: ./services/api
+      dockerfile: Dockerfile
+    container_name: bhuladajyu-worker
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-bhuladajyu}:${POSTGRES_PASSWORD:-change_me_local_only}@postgres:5432/${POSTGRES_DB:-bhuladajyu}
+      FILE_VAULT_DIR: /var/bhuladajyu/vault
+    volumes:
+      - vaultdata:/var/bhuladajyu/vault
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["python", "-m", "app.worker.runner"]
+
+volumes:
+  pgdata:
+  vaultdata:

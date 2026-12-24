@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "BHULADAJYU RIDE",
+    "slug": "bhuladajyu-passenger",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF8ED"
+    },
+    "android": {
+      "package": "com.bhuladajyu.passenger"
+    }
+  }
+}

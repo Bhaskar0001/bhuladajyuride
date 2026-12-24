@@ -1,0 +1,107 @@
+{
+  "brand": {
+    "name": "BHULADAJYU RIDE",
+    "tagline": "कुमाऊँ से जुड़ा",
+    "welcomeHeadline": "अपने गाँव से भरोसेमंद गाड़ी बुक करें।",
+    "enter": "आगे बढ़ें",
+    "getStarted": "शुरू करें",
+    "needHelpBooking": "बुकिंग में मदद चाहिए"
+  },
+  "nav": {
+    "home": "होम",
+    "bookings": "मेरी बुकिंग",
+    "help": "मदद",
+    "profile": "प्रोफ़ाइल",
+    "duty": "ड्यूटी",
+    "trips": "यात्राएँ",
+    "earnings": "कमाई",
+    "account": "खाता"
+  },
+  "actions": {
+    "continue": "आगे बढ़ें",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "confirm": "पक्का करें",
+    "decline": "मना करें",
+    "retry": "फिर से कोशिश करें",
+    "refresh": "फिर देखें",
+    "callSupport": "सहायता को कॉल करें",
+    "call112": "112 पर कॉल करें",
+    "rideNow": "अभी राइड",
+    "scheduleRide": "तय समय",
+    "sharedSeat": "साझा सीट",
+    "goOnline": "ऑनलाइन आएँ",
+    "goOffline": "ऑफ़लाइन हों"
+  },
+  "status": {
+    "REQUESTED": "अनुरोध भेजा गया",
+    "MATCHING": "ड्राइवर खोज रहे हैं",
+    "DRIVER_ACCEPTED": "ड्राइवर ने जवाब दिया। किराया जाँचें",
+    "BOOKED": "बुकिंग पक्की हुई",
+    "DRIVER_ARRIVING": "ड्राइवर आ रहे हैं",
+    "DRIVER_ARRIVED": "ड्राइवर पहुँच गए हैं",
+    "TRIP_STARTED": "यात्रा शुरू हुई",
+    "COMPLETED": "यात्रा पूरी हुई",
+    "EXPIRED": "किसी ड्राइवर ने पुष्टि नहीं की",
+    "CANCELLED": "रद्द की गई",
+    "DRIVER_NO_SHOW": "ड्राइवर नहीं आए",
+    "PASSENGER_NO_SHOW": "पिकअप छूट गया",
+    "DISPUTED": "जाँच में है"
+  },
+  "states": {
+    "loading": "लोड हो रहा है…",
+    "checkingConnection": "कनेक्शन जाँचा जा रहा है…",
+    "emptyTitle": "अभी कोई जानकारी नहीं है",
+    "emptyBookings": "अभी कोई बुकिंग नहीं है",
+    "emptyDriverJobs": "अभी कोई राइड अनुरोध नहीं है",
+    "connectionFailedTitle": "जानकारी नहीं खुल सकी",
+    "connectionFailedBody": "कृपया अपना नेटवर्क जाँचें और फिर से कोशिश करें।",
+    "lastUpdated": "अंतिम अपडेट",
+    "noVehiclesTitle": "अभी कोई पक्की गाड़ी उपलब्ध नहीं है",
+    "noVehiclesBody": "बाद के लिए समय तय करें या हमें कॉल करें।"
+  },
+  "errors": {
+    "NETWORK_OFFLINE": "नेटवर्क नहीं है। आपका अनुरोध भेजा नहीं गया। फिर से कोशिश करें।",
+    "NETWORK_TIMEOUT": "आपकी बुकिंग जाँची जा रही है…",
+    "NO_DRIVER_AVAILABLE": "कोई पक्की गाड़ी उपलब्ध नहीं है। बाद के लिए समय तय करें या हमें कॉल करें।",
+    "SEAT_ALREADY_TAKEN": "वे सीटें अभी बुक हो गईं। कृपया फिर चुनें।",
+    "INVALID_TRANSITION": "इस बुकिंग की स्थिति अभी बदल गई है। कृपया फिर देखें।",
+    "DRIVER_NOT_ELIGIBLE": "ऑनलाइन आने से पहले सभी ज़रूरी दस्तावेज़ सत्यापित और वैध होने चाहिए।",
+    "OTP_INVALID": "यह कोड मेल नहीं खाया। यात्री से फिर पूछें।",
+    "OTP_LOCKED": "कई बार गलत कोड डाला गया। कुछ मिनट रुकें या सहायता पर कॉल करें।",
+    "FEATURE_DISABLED": "यह सुविधा अभी उपलब्ध नहीं है।",
+    "ACTIVE_BOOKING_EXISTS": "पहले अपनी चल रही बुकिंग पूरी या रद्द करें।",
+    "UNKNOWN_ERROR": "यह काम नहीं हो सका। फिर से कोशिश करें या सहायता पर कॉल करें।"
+  },
+  "driver": {
+    "homeTitle": "ड्राइवर ड्यूटी",
+    "statusOffline": "ऑफ़लाइन",
+    "statusOnline": "ऑनलाइन",
+    "verificationNotice": "ऑनलाइन आने से पहले खाते का सत्यापन ज़रूरी है।",
+    "documentsTitle": "दस्तावेज़"
+  },
+  "passenger": {
+    "homeSubtitle": "अपने गाँव से सत्यापित स्थानीय गाड़ी बुक करें।",
+    "whereTo": "कहाँ जाना है?",
+    "pickup": "पिकअप",
+    "activeBooking": "चल रही बुकिंग",
+    "sharedSeatHiddenNote": "अभी केवल उपलब्ध सवारी विकल्प दिखाए गए हैं।"
+  },
+  "web": {
+    "portalTitle": "BHULADAJYU RIDE — संचालन",
+    "navOverview": "सारांश",
+    "navDispatch": "लाइव डिस्पैच",
+    "navVerification": "सत्यापन",
+    "navRoutes": "रूट व गाँव",
+    "navFareBands": "किराया सीमा",
+    "navIncidents": "आपातकाल व शिकायत",
+    "navAudit": "गतिविधि लॉग",
+    "navSettings": "सेटिंग्स",
+    "notLoadedTitle": "जानकारी नहीं खुल सकी",
+    "notLoadedBody": "कृपया कनेक्शन जाँचें और फिर कोशिश करें। कोई नक़ली जानकारी नहीं दिखाई जाती।",
+    "adminSignInRequired": "इस भाग को देखने के लिए साइन-इन ज़रूरी है।"
+  },
+  "maps": {
+    "attribution": "मानचित्र जानकारी © OpenStreetMap योगदानकर्ता"
+  }
+}
